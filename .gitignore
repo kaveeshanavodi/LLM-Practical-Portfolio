@@ -1,0 +1,36 @@
+# Virtual environments, Python caches
+.venv/
+venv/
+rag_env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Credentials, private configuration and authentication
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+client_secret*.json
+*.key
+*.pem
+
+# Private inputs, generated stores and large models
+**/chroma_db/
+**/chroma/
+**/uploads/
+**/data/private/
+**/checkpoints/
+**/final_adapter/
+**/lora_output/
+*.pt
+*.pth
+*.safetensors
+*.bin
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
