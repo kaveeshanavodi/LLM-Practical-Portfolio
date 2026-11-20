@@ -1,6 +1,7 @@
 import re
 from pathlib import Path
 from collections import Counter 
+import csv
 
 import pandas as pd
 from sklearn.model_selection import train_test_split
@@ -23,6 +24,7 @@ for filename in files:
         sep="\t",
         header=None,
         names=["text", "label"],
+        quoting=csv.QUOTE_NONE,
     )
     dataset["source"] = filename.replace("_labelled.txt", "")
     datasets.append(dataset)
