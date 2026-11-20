@@ -9,7 +9,9 @@ I worked on this practical during the lecturer using LabSheet 03 and the lecture
 ## Implementation
 I loaded a small sample of 150 stories from the TinyStories dataset using Hugging Face.
 
-I prepared the story text for training and used a Tiny Transformer model to learn patterns from the data. I trained the model for four epochs and checked both training and validation loss.
+I prepared the story text for training and used a Tiny Transformer model to learn patterns from the data. I trained the model using PyTorch and checked both training and validation loss.
+
+I first trained the model for 4 epochs and then increased the training to 6 epochs to compare the results.
 
 Finally, I calculated validation preplexity, generated a short story sample and saved the loss graph in the results folder.
 
@@ -17,15 +19,27 @@ Finally, I calculated validation preplexity, generated a short story sample and 
 - Epochs - 4
 - Final training loss - 2.658
 - Final validation loss - 2.650
+- Validation perplexity - 14.15
 
-The training loss decreased from 3.042 to 2.658, while the validation loss decreased from 3.067 to 2.605.
+- Epochs - 6
+- Final training loss - 2.496
+- Final validation loss - 2.567
+- Validation perplexity - 13.03
 
-The model generated a short text sample, but some words were unclear. I included the saved training and validation loss plot in the results folder.
+The training and validation loss decreased in both experiments. Increasesing the number of epochsimproved the validation loss and perplexity.
+
+However, the generated text still contained unclear words and did not not form a fully meaning story.
+
+I included the baseline and updated loss graphs, generated text samples and model configurations in the result folder.
 
 ## Challenges & Observations
 While preparing my code, I had problems installing the datasets package because the download timed out. I fixed this and reused an existing Python environment with PyTorch.
 
-I observed that both training and validation loss decreased over the four epochs. However, the generated text was not fully meaningful, so the model still has limitations. 
+I also experienced connection timeouts while loading TinyStories from Hugging Face, but the dataset eventually loaded successfully.
+
+I observed that training for more epochs reduced the model's loss. However, the generated text was still difficult to understand. I learned that more training alone does not gurantee meaningful text generation, and the model may need more training data or further improvements.
 
 ## Learning Outcomes
-I learned how to add a small text dataset, train a Tiny Transformer and compare training and validation loss. I also learned how preplexity and genrated text can help me evaluate a language model.
+I learned how to add a small text dataset, train a Tiny Transformer and compare training and validation loss. 
+
+I also learned how preplexity and genrated text can help me evaluate a language model. By comparing two training experiments, i understood how changing the number of epochs can affect model performance.

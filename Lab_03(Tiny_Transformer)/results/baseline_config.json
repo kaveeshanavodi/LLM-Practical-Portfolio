@@ -1,0 +1,6 @@
+{
+  "embed_dim": 48,
+  "heads": 2,
+  "layers": 1,
+  "block_size": 48
+}

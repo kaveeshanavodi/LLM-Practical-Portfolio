@@ -82,7 +82,7 @@ def evaluate(source):
 # Train & record both losses
 train_history = []
 val_history = []
-for epoch in range(4):
+for epoch in range(6):
     model.train()
     for step in range(30):
         x, y = get_batch(train_data)
