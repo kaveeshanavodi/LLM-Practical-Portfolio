@@ -34,3 +34,8 @@ client_secret*.json
 # OS files
 .DS_Store
 Thumbs.db
+
+# Lab 04 model backups
+Lab_04(Fine_Tuning)/saved_models/
+Lab_04(Fine_Tuning)/lora_output/
+Lab_04(Fine_Tuning)/lora_output_improved/
