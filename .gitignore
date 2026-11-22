@@ -39,3 +39,10 @@ Thumbs.db
 Lab_04(Fine_Tuning)/saved_models/
 Lab_04(Fine_Tuning)/lora_output/
 Lab_04(Fine_Tuning)/lora_output_improved/
+
+# Lab 05 local files
+Lab_05(RAG_Pipeline)/Part_01_Basic_RAG/rag_env/
+Lab_05(RAG_Pipeline)/Part_01_Basic_RAG/chroma_db/
+Lab_05(RAG_Pipeline)/Part_01_Basic_RAG/data/
+Lab_05(RAG_Pipeline)/Part_01_Basic_RAG/reference_pdfs/
+__pycache__/
