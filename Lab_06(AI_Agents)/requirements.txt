@@ -1,0 +1,14 @@
+# Reuse the Lab 05 rag_env virtual environment.
+langchain-core
+langchain-ollama
+langchain-community
+langchain-chroma
+langchain-text-splitters
+chromadb
+pymupdf
+pyautogui
+pygetwindow
+psutil
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib

@@ -46,3 +46,10 @@ Lab_05(RAG_Pipeline)/Part_01_Basic_RAG/chroma_db/
 Lab_05(RAG_Pipeline)/Part_01_Basic_RAG/data/
 Lab_05(RAG_Pipeline)/Part_01_Basic_RAG/reference_pdfs/
 __pycache__/
+
+# Lab 06 sensitive files 
+Lab_06(AI_Agents)/credentials.json
+Lab_06(AI_Agents)/token.json
+Lab_06(AI_Agents)/local_memory/
+Lab_06(AI_Agents)/workspace/
+Lab_06(AI_Agents)/__pycache__/
